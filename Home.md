@@ -1,0 +1,2 @@
+Welcome to the Introduction-to-HTML wiki!
+I start working on the HTML to learn and for hands-on practice side by side and I'm enforcing myself by upload the code on GitHub to ensure that I'll learn advanced topics of Html to improve my skills and code which is uploaded here with the passage of time ;)  
