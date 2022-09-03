@@ -1,2 +1,2 @@
 Welcome to the Introduction-to-HTML wiki!
-I start working on the HTML to learn and for hands-on practice side by side and I'm enforcing myself by upload the code on GitHub to ensure that I'll learn advanced topics of Html to improve my skills and code which is uploaded here with the passage of time ;)  
+I start working on this repo to learn and for hands-on experience on HTML and I'll upload the code on this repo to learn advanced topics of HTML to improve my skills and coding techniques with the passage of time ;)  
